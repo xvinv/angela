@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>HYBRIDO | Laboratorio de Identidad</title>
+    <meta
+        content="Agencia de Branding Estratégico especializada en la concepción, gestación y materialización de identidades vivas."
+        name="description" />
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Syne:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link href="css/style.css?v=1.1" rel="stylesheet" />
+
+    <!-- Open Graph -->
+    <meta content="HYBRIDO | Laboratorio de Identidad" property="og:title" />
+    <meta
+        content="Agencia de Branding Estratégico especializada en la concepción, gestación y materialización de identidades vivas."
+        property="og:description" />
+    <meta content="https://hybrido.com.mx/assets/og-image.jpg" property="og:image" />
+    <meta content="https://hybrido.com.mx/index.html" property="og:url" />
+    <meta content="website" property="og:type" />
+    <!-- Favicons -->
+    <link href="assets/favicon.ico" rel="icon" sizes="any" />
+    <link href="assets/icon.svg" rel="icon" type="image/svg+xml" />
+    <link href="assets/apple-touch-icon.png" rel="apple-touch-icon" />
+</head>
+
+<body class="dark-theme">
+    <div class="noise-overlay"></div>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    <nav class="navbar">
+        <div class="logo"><a href="#hero" style="display:block;"><img alt="HYBRIDO"
+                    src="assets/Hybrido-Logotipo-Blanco.svg" style="height: 24px; object-fit: contain;" /></a></div>
+        <div class="menu-btn" id="menuBtn">
+            <span class="line"></span>
+            <span class="line"></span>
+        </div>
+    </nav>
+    <!-- Menú Overlay -->
+    <div class="menu-overlay" id="menuOverlay">
+        <nav class="menu-nav-links">
+            <a class="menu-link fade-up-menu" href="#portfolio">Portafolio</a>
+            <a class="menu-link fade-up-menu" href="#testimonials">Testimonios</a>
+            <a class="menu-link fade-up-menu" href="#metrics">Impacto Global</a>
+            <a class="menu-link fade-up-menu" href="#focus">Nuestras Áreas de Enfoque</a>
+            <a class="menu-link fade-up-menu" href="#cta">Contacto</a>
+        </nav>
+    </div>
+    <main class="scroll-container">
+        <!-- 1. Hero -->
+        <section class="panel hero" id="hero">
+            <div class="hero-content">
+                <h1 class="split-text">Creamos<br />identidades que<br />trascienden.</h1>
+                <p class="subtitle fade-up delay-1">Diseño, branding y estrategia <br>para marcas
+                    con propósito</p>
+                <div class="hero-cta fade-up delay-2">
+                    <a class="btn-scroll" href="#portfolio">
+                        Ver portafolio
+                        <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"
+                            width="20">
+                            <path d="M12 5v14M19 12l-7 7-7-7"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <!-- Background: Motion Tracking Hero -->
+            <div class="hero-bg-layer">
+                <video autoplay="" id="hero-bg-video" loop="" muted="" playsinline=""
+                    src="assets/Movimiento.mp4"></video>
+                <canvas id="hero-tracking-canvas"></canvas>
+            </div>
+        </section>
+        <!-- 1.5 Portafolio -->
+        <section class="panel portfolio" id="portfolio">
+            <img alt="" class="env-gif meta-far parallax" data-speed="0.05" loading="lazy" src="assets/10.gif"
+                style="top: 10%; right: 5%;" />
+            <div class="container">
+                <span class="eyebrow fade-up">01. VISIÓN</span>
+                <h2 class="section-title fade-up"
+                    style="display: block !important; width: 100% !important; text-align: center !important;">Portafolio
+                </h2>
+                <div class="portfolio-header fade-up" style="justify-content: center;">
+                    <div class="portfolio-controls">
+                        <div class="portfolio-search">
+                            <input id="searchInput" placeholder="Buscar proyecto..." type="text" />
+                        </div>
+                        <div class="portfolio-filters">
+                            <button class="filter-btn active" data-filter="all">Todos</button>
+                            <button class="filter-btn" data-filter="branding">Branding</button>
+                            <button class="filter-btn" data-filter="estrategia">Estrategia</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Grid de proyectos -->
+                <div class="portfolio-grid" id="portfolioGrid">
+                    <div class="port-item fade-up delay-1" data-category="branding"
+                        data-name="mutación beta rocas branding">
+                        <div class="port-img-wrapper">
+                            <img alt="Paragon" loading="lazy" src="assets/paragon_branding.gif" />
+                        </div>
+                        <div class="port-info">
+                            <h3>Paragon</h3>
+                            <p>Branding Inmobiliario</p>
+                        </div>
+                    </div>
+                    <div class="port-item fade-up delay-2" data-category="estrategia" data-name="sistema delta">
+                        <div class="port-img-wrapper">
+                            <img alt="DENUMA" loading="lazy" src="assets/denuma_branding.gif" />
+                        </div>
+                        <div class="port-info">
+                            <h3>DENUMA</h3>
+                            <p>Sistema de Marca</p>
+                        </div>
+                    </div>
+                    <div class="port-item fade-up delay-3" data-category="branding" data-name="estudio omega">
+                        <div class="port-img-wrapper">
+                            <img alt="The Hive" loading="lazy" src="assets/the_hive_branding.gif" />
+                        </div>
+                        <div class="port-info">
+                            <h3>The Hive</h3>
+                            <p>Branding Inmobiliario</p>
+                        </div>
+                    </div>
+                    <div class="port-item fade-up delay-1" data-category="branding"
+                        data-name="identidad nubes branding">
+                        <div class="port-img-wrapper">
+                            <img alt="Inside Living" loading="lazy" src="assets/inside_living_branding.gif" />
+                        </div>
+                        <div class="port-info">
+                            <h3>Inside Living</h3>
+                            <p>Branding Inmobiliario</p>
+                        </div>
+                    </div>
+                    <div class="port-item fade-up delay-2" data-category="estrategia" data-name="proyecto gamma">
+                        <div class="port-img-wrapper">
+                            <img alt="Somos Padel" loading="lazy" src="assets/somos_padel_branding.gif" />
+                        </div>
+                        <div class="port-info">
+                            <h3>Somos Padel</h3>
+                            <p>Branding &amp; Arquitectura</p>
+                        </div>
+                    </div>
+                    <div class="port-item fade-up delay-3" data-category="estrategia"
+                        data-name="proyecto alpha liquido estrategia">
+                        <div class="port-img-wrapper">
+                            <img alt="La Fábrica" loading="lazy" src="assets/la_fabrica_branding.gif" />
+                        </div>
+                        <div class="port-info">
+                            <h3>La Fábrica</h3>
+                            <p>Campaña de Preventas</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-more fade-up delay-4"
+                    style="text-align: center; margin-top: 4rem; display: flex; justify-content: center;">
+                    <a href="https://www.behance.net/hybridodigital" target="_blank" rel="noopener noreferrer"
+                        class="btn-more-behance">
+                        Ver más en Behance
+                        <svg fill="none" height="14" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                            width="14">
+                            <path d="M5 12h14M12 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- 7. Testimonios (New Order 03) -->
+        <section class="panel testimonials" id="testimonials">
+            <img alt="" class="env-gif meta-mid parallax" data-speed="0.12" loading="lazy" src="assets/11.gif"
+                style="top: 30%; left: -5%;" />
+            <div class="container">
+                <span class="eyebrow text-center fade-up">02. RESONANCIA</span>
+                <h2 class="section-title text-center fade-up">Testimonios</h2>
+                <div class="testim-carousel-wrapper">
+                    <button aria-label="Anterior" class="testim-prev testim-nav-btn">
+                        <svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"
+                            width="24">
+                            <path d="M15 18l-6-6 6-6"></path>
+                        </svg>
+                    </button>
+                    <div class="testim-grid-container">
+                        <div class="testim-grid">
+                            <div class="testim-card fade-up">
+                                <div class="testim-avatar"
+                                    style="width: 24px; height: 24px; border-radius: 50%; overflow: hidden; margin: 0 auto 0.5rem auto; display: flex; align-items: center; justify-content: center;">
+                                    <img alt="User Profile" loading="lazy" src="assets/noun-profile.svg"
+                                        style="width: 100%; height: 100%; opacity: 1;" />
+                                </div>
+                                <div class="stars">
+                                    <svg viewbox="0 0 24 24">
+                                        <path
+                                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                                        </path>
+                                    </svg>
+                                    <svg viewbox="0 0 24 24">
+                                        <path
+                                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                                        </path>
+                                    </svg>
+                                    <svg viewbox="0 0 24 24">
+                                        <path
+                                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                                        </path>
+                                    </svg>
+                                    <svg viewbox="0 0 24 24">
+                                        <path
+                                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                                        </path>
+                                    </svg>
+                                    <svg viewbox="0 0 24 24">
+                                        <path
+                                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <p class="quote">"Me apoyaron con una solución rápida y profesional. Encontraron
+                                    exactamente lo
+                                    que necesitaba y lo entregaron en el formato adecuado. ¡Siempre cumplen y superan
+                                    expectativas!"</p>
+                                <p class="author">— Blanca A.</p>
+                            </div>
+                            <div class="testim-card fade-up delay-1">
+                                <div class="testim-avatar"
+                                    style="width: 24px; height: 24px; border-radius: 50%; overflow: hidden; margin: 0 auto 0.5rem auto; display: flex; align-items: center; justify-content: center;">
+                                    <img alt="User Profile" loading="lazy" src="assets/noun-profile.svg"
+                                        style="width: 100%; height: 100%; opacity: 1;" />
+                                </div>
+                                <div class="stars">
+                                    <svg viewbox="0 0 24 24">
+                                        <path
+                                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                                        </path>
+                                    </svg>
+                                    <svg viewbox="0 0 24 24">
+                                        <path
+                                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                                        </path>
+                                    </svg>
+                                    <svg viewbox="0 0 24 24">
+                                        <path
+                                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                                        </path>
+                                    </svg>
+                                    <svg viewbox="0 0 24 24">
+                                        <path
+                                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                                        </path>
+                                    </svg>
+                                    <svg viewbox="0 0 24 24">
+                                        <path
+                                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <p class="quote">"Hace tiempo nos ayudaron a definir nuestra marca, y hoy sigue
+                                    funcionando con
+                                    fuerza. Es increíble ver cómo el trabajo bien hecho perdura y sigue siendo
+                                    relevante."</p>
+                                <p class="author">— Javier M.</p>
+                            </div>
+                            <div class="testim-card fade-up delay-2">
+                                <div class="testim-avatar"
+                                    style="width: 24px; height: 24px; border-radius: 50%; overflow: hidden; margin: 0 auto 0.5rem auto; display: flex; align-items: center; justify-content: center;">
+                                    <img alt="User Profile" loading="lazy" src="assets/noun-profile.svg"
+                                        style="width: 100%; height: 100%; opacity: 1;" />
+                                </div>
+                                <div class="stars">
+                                    <svg viewbox="0 0 24 24">
+                                        <path
+                                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                                        </path>
+                                    </svg>
+                                    <svg viewbox="0 0 24 24">
+                                        <path
+                                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                                        </path>
+                                    </svg>
+                                    <svg viewbox="0 0 24 24">
+                                        <path
+                                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                                        </path>
+                                    </svg>
+                                    <svg viewbox="0 0 24 24">
+                                        <path
+                                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                                        </path>
+                                    </svg>
+                                    <svg viewbox="0 0 24 24">
+                                        <path
+                                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <p class="quote">"Confío plenamente en su trabajo y quiero seguir colaborando con ellos.
+                                    Siempre
+                                    se adaptan a mis necesidades y hasta me ofrecen paquetes a la medida para optimizar
+                                    mis
+                                    proyectos. ¡Los valoro muchísimo!"
+                                </p>
+                                <p class="author">— Jessika M.</p>
+                            </div>
+                            <div class="testim-card fade-up delay-3">
+                                <div class="testim-avatar"
+                                    style="width: 24px; height: 24px; border-radius: 50%; overflow: hidden; margin: 0 auto 0.5rem auto; display: flex; align-items: center; justify-content: center;">
+                                    <img alt="User Profile" loading="lazy" src="assets/noun-profile.svg"
+                                        style="width: 100%; height: 100%; opacity: 1;" />
+                                </div>
+                                <div class="stars">
+                                    <svg viewbox="0 0 24 24">
+                                        <path
+                                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                                        </path>
+                                    </svg>
+                                    <svg viewbox="0 0 24 24">
+                                        <path
+                                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                                        </path>
+                                    </svg>
+                                    <svg viewbox="0 0 24 24">
+                                        <path
+                                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                                        </path>
+                                    </svg>
+                                    <svg viewbox="0 0 24 24">
+                                        <path
+                                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                                        </path>
+                                    </svg>
+                                    <svg viewbox="0 0 24 24">
+                                        <path
+                                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <p class="quote">"Estoy impresionada con el resultado. Supieron captar lo que
+                                    significa
+                                    mi marca
+                                    y plasmarlo en un concepto y logo increíbles. Realmente enamorada del proyecto,
+                                    tienen un
+                                    don especial para crear."</p>
+                                <p class="author">— Mar C.</p>
+                            </div>
+                        </div>
+                    </div> <!-- /testim-grid-container -->
+                    <button aria-label="Siguiente" class="testim-next testim-nav-btn">
+                        <svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"
+                            width="24">
+                            <path d="M9 18l6-6-6-6"></path>
+                        </svg>
+                    </button>
+                </div> <!-- /testim-carousel-wrapper -->
+            </div>
+        </section>
+        <!-- 6. Métricas / credibilidad + Radar Map (New Order 07) -->
+        <section class="panel metrics" id="metrics">
+            <img alt="" class="env-gif meta-near meta-reduced parallax" data-speed="-0.1" loading="lazy"
+                src="assets/12.gif" style="bottom: 10%; right: -10%;" />
+            <div class="container">
+                <span class="eyebrow text-center fade-up" style="display:block; text-align:center;">03. IMPACTO</span>
+                <h2 class="section-title text-center fade-up" style="margin-bottom: 3rem;">Impacto
+                    Global</h2>
+                <div class="radar-map-container fade-up delay-1">
+                    <div class="radar-scan"></div>
+                    <div class="radar-grid"></div>
+                    <div class="map-relative-wrapper">
+                        <!-- Vector Map of the World -->
+                        <img alt="Mapa Mundial" class="world-map-svg" loading="lazy"
+                            src="https://upload.wikimedia.org/wikipedia/commons/8/80/World_map_-_low_resolution.svg" />
+                        <!-- Nodes (Radar points) -->
+                        <div class="map-node tooltip-point" data-location="Pakistan" style="left: 67.3%; top: 39.3%;">
+                        </div>
+                        <div class="map-node tooltip-point" data-location="Bangladesh" style="left: 73.9%; top: 42.3%;">
+                        </div>
+                        <div class="map-node tooltip-point" data-location="Morocco" style="left: 45.4%; top: 40.5%;">
+                        </div>
+                        <div class="map-node tooltip-point" data-location="Netherlands"
+                            style="left: 49.2%; top: 27.9%;"></div>
+                        <div class="map-node tooltip-point" data-location="France" style="left: 48.5%; top: 31.0%;">
+                        </div>
+                        <div class="map-node tooltip-point" data-location="Spain" style="left: 46.6%; top: 34.4%;">
+                        </div>
+                        <!-- Mexico -->
+                        <div class="map-node tooltip-point" data-location="Monterrey" style="left: 18.8%; top: 41.1%;">
+                        </div>
+                        <div class="map-node tooltip-point" data-location="CDMX" style="left: 19.0%; top: 44.9%;"></div>
+                        <div class="map-node tooltip-point" data-location="Querétaro" style="left: 18.6%; top: 44.2%;">
+                        </div>
+                        <div class="map-node tooltip-point" data-location="Cancún" style="left: 22.5%; top: 43.7%;">
+                        </div>
+                        <!-- USA -->
+                        <div class="map-node tooltip-point" data-location="Utah (USA)" style="left: 16.0%; top: 32.0%;">
+                        </div>
+                        <div class="map-node tooltip-point" data-location="Miami (USA)"
+                            style="left: 24.6%; top: 40.8%;"></div>
+                        <div class="map-node tooltip-point" data-location="Los Angeles (USA)"
+                            style="left: 14.8%; top: 36.8%;"></div>
+                        <!-- Germany -->
+                        <div class="map-node tooltip-point" data-location="Germany (NRW)"
+                            style="left: 50.4%; top: 28.5%;"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="metrics-grid" style="margin-top: 4rem;">
+                <div class="metric fade-up">
+                    <span class="number" data-target="+150">+150</span>
+                    <span class="label">Proyectos gestados</span>
+                </div>
+                <div class="metric fade-up delay-1">
+                    <span class="number">+10 Países</span>
+                    <span class="label">Colaboración internacional</span>
+                </div>
+                <div class="metric fade-up delay-2">
+                    <span class="number" data-target="+95%">+95%</span>
+                    <span class="label">SATISFACCIÓN RECORD</span>
+                </div>
+            </div>
+
+        </section>
+        <!-- 2. Áreas de Enfoque -->
+        <section class="panel focus-areas" id="focus">
+            <img alt="" class="env-gif meta-mid parallax" data-speed="0.2" loading="lazy" src="assets/10.gif"
+                style="top: 20%; right: 10%;" />
+            <img alt="" class="env-gif meta-far parallax" data-speed="0.08" loading="lazy" src="assets/11.gif"
+                style="top: 60%; left: 5%;" />
+            <div class="container">
+                <div class="text-center" style="margin-bottom: 3rem;">
+                    <span class="eyebrow fade-up" style="display:block; text-align:center;">04. ENFOQUE</span>
+                    <h2 class="section-title fade-up text-center">Nuestras Áreas de Enfoque</h2>
+                </div>
+                <!-- 1) Desarrollo de Marca -->
+                <div class="services-grid" style="margin-bottom: var(--space-xl);">
+                    <div class="service-col sticky-col fade-up">
+                        <h2 class="section-title" style="font-size: clamp(1.8rem, 3vw, 2rem);">Desarrollo de Marca e
+                            Identidad<span class="accordion-icon"><svg fill="none" height="24" stroke="currentColor"
+                                    stroke-width="2" viewbox="0 0 24 24" width="24">
+                                    <path d="M6 9l6 6 6-6"></path>
+                                </svg></span></h2>
+                    </div>
+                    <div class="service-list">
+                        <a class="service-item fade-up text-hover" href="estrategia-posicionamiento.html"
+                            style="text-decoration:none; color:inherit; display:flex;">
+                            <div class="service-img-col">
+                                <img alt="Categoría 01" class="service-gif" loading="lazy" src="assets/01.gif" />
+                            </div>
+                            <div class="service-text-col">
+                                <span class="sv-number">01</span>
+                                <h3>Estrategia &amp; Posicionamiento</h3>
+                                <p>Construcción del núcleo estratégico, voz y relato genuino para figuras, productos o
+                                    corporaciones.</p>
+                            </div>
+                        </a>
+                        <a class="service-item fade-up text-hover" href="identidad-visual-sistema.html"
+                            style="text-decoration:none; color:inherit; display:flex;">
+                            <div class="service-img-col">
+                                <img alt="Categoría 02" class="service-gif" loading="lazy" src="assets/02.gif" />
+                            </div>
+                            <div class="service-text-col">
+                                <span class="sv-number">02</span>
+                                <h3>Identidad Visual &amp; Sistema</h3>
+                                <p>Desarrollo de lenguaje estético y funcional que sostiene la arquitectura de la marca
+                                    a
+                                    largo plazo.</p>
+                            </div>
+                        </a>
+                        <a class="service-item fade-up text-hover" href="evolucion-rebranding.html"
+                            style="text-decoration:none; color:inherit; display:flex;">
+                            <div class="service-img-col">
+                                <img alt="Categoría 03" class="service-gif" loading="lazy" src="assets/03.gif" />
+                            </div>
+                            <div class="service-text-col">
+                                <span class="sv-number">03</span>
+                                <h3>Evolución &amp; Rebranding</h3>
+                                <p>Reestructuración y adaptación de marcas que buscan un significado moderno sin perder
+                                    su
+                                    código genético.</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <!-- 2) Dirección Creativa -->
+                <div class="services-grid" style="margin-bottom: var(--space-xl);">
+                    <div class="service-col sticky-col fade-up">
+                        <h2 class="section-title" style="font-size: clamp(1.8rem, 3vw, 2rem);">Dirección Creativa y
+                            Producción Audiovisual<span class="accordion-icon"><svg fill="none" height="24"
+                                    stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24">
+                                    <path d="M6 9l6 6 6-6"></path>
+                                </svg></span></h2>
+                    </div>
+                    <div class="service-list">
+                        <a class="service-item fade-up text-hover" href="live-action-cinematografia.html"
+                            style="text-decoration:none; color:inherit; display:flex;">
+                            <div class="service-img-col">
+                                <img alt="Categoría 04" class="service-gif" loading="lazy" src="assets/04.gif" />
+                            </div>
+                            <div class="service-text-col">
+                                <span class="sv-number">01</span>
+                                <h3>Live Action &amp; Cinematografía</h3>
+                                <p>Narrativa visual y dirección fotográfica de alto estándar en entornos reales y
+                                    controlados.</p>
+                            </div>
+                        </a>
+                        <a class="service-item fade-up text-hover" href="animacion-entornos-virtuales.html"
+                            style="text-decoration:none; color:inherit; display:flex;">
+                            <div class="service-img-col">
+                                <img alt="Categoría 05" class="service-gif" loading="lazy" src="assets/05.gif" />
+                            </div>
+                            <div class="service-text-col">
+                                <span class="sv-number">02</span>
+                                <h3>Animación &amp; Entornos Virtuales</h3>
+                                <p>Creación volumétrica 2D y 3D junto con arte generativo AI para texturas imposibles.
+                                </p>
+                            </div>
+                        </a>
+                        <a class="service-item fade-up text-hover" href="ejecucion-integral.html"
+                            style="text-decoration:none; color:inherit; display:flex;">
+                            <div class="service-img-col">
+                                <img alt="Categoría 06" class="service-gif" loading="lazy" src="assets/06.gif" />
+                            </div>
+                            <div class="service-text-col">
+                                <span class="sv-number">03</span>
+                                <h3>Ejecución Integral</h3>
+                                <p>Producción escalable para videoclips musicales, manifiestos corporativos y campañas
+                                    de
+                                    formato dinámico.</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <!-- 3) Presencia Digital -->
+                <div class="services-grid">
+                    <div class="service-col sticky-col fade-up">
+                        <h2 class="section-title" style="font-size: clamp(1.8rem, 3vw, 2rem);">Ecosistema Digital &amp;
+                            Entretenimiento<span class="accordion-icon"><svg fill="none" height="24"
+                                    stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24">
+                                    <path d="M6 9l6 6 6-6"></path>
+                                </svg></span></h2>
+                    </div>
+                    <div class="service-list">
+                        <a class="service-item fade-up text-hover" href="curaduria-redes.html"
+                            style="text-decoration:none; color:inherit; display:flex;">
+                            <div class="service-img-col">
+                                <img alt="Categoría 07" class="service-gif" loading="lazy" src="assets/07.gif" />
+                            </div>
+                            <div class="service-text-col">
+                                <span class="sv-number">01</span>
+                                <h3>Curaduría de Redes</h3>
+                                <p>Gestión metódica de canales digitales para mantener un halo de misterio magnético y
+                                    profesional.</p>
+                            </div>
+                        </a>
+                        <a class="service-item fade-up text-hover" href="conversion-campanas.html"
+                            style="text-decoration:none; color:inherit; display:flex;">
+                            <div class="service-img-col">
+                                <img alt="Categoría 08" class="service-gif" loading="lazy" src="assets/08.gif" />
+                            </div>
+                            <div class="service-text-col">
+                                <span class="sv-number">02</span>
+                                <h3>Conversión &amp; Campañas</h3>
+                                <p>Ingeniería psicológica visual para reducir fricciones y direccionar tráfico hacia
+                                    metas
+                                    comerciales claras.</p>
+                            </div>
+                        </a>
+                        <a class="service-item fade-up text-hover" href="identidad-sonora-musical.html"
+                            style="text-decoration:none; color:inherit; display:flex;">
+                            <div class="service-img-col">
+                                <img alt="Categoría 09" class="service-gif" loading="lazy" src="assets/09.gif" />
+                            </div>
+                            <div class="service-text-col">
+                                <span class="sv-number">03</span>
+                                <h3>Identidad Sonora &amp; Musical</h3>
+                                <p>Producción, masterización y diseño sonoro integral para elevar propuestas visuales y
+                                    discografías enteras.</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 8. Llamado a la acción final / Contacto (New Order 09) -->
+        <section class="panel cta" id="cta" style="min-height: auto; padding: 6rem 0;">
+            <img alt="" class="env-gif meta-near meta-reduced parallax" data-speed="-0.15" loading="lazy"
+                src="assets/12.gif" style="top: 0%; left: -5%;" />
+            <div class="container text-center">
+                <span class="eyebrow fade-up">05. CONTACTO</span>
+                <h2 class="huge-title fade-up">Escríbenos</h2>
+                <div class="cta-wrapper fade-up delay-1">
+                    <p class="subtitle" style="margin-top: 1rem;">Escríbenos para solicitar tu cotización.</p>
+                    <form class="contact-form"
+                        style="max-width: 500px; margin: 2rem auto; text-align: left; width: 100%;">
+                        <!-- Formulario oculto temporalmente
+                        <div style="margin-bottom: 1.5rem;">
+                            <label
+                                style="display:block; margin-bottom:.5rem; color:var(--muted); font-size:var(--text-sm);">Nombre</label>
+                            <input required=""
+                                style="width:100%; padding:1rem; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); color:#fff; border-radius:4px; font-family:var(--font-sans);"
+                                type="text" />
+                        </div>
+                        <div style="margin-bottom: 1.5rem;">
+                            <label
+                                style="display:block; margin-bottom:.5rem; color:var(--muted); font-size:var(--text-sm);">Correo
+                                Electrónico</label>
+                            <input required=""
+                                style="width:100%; padding:1rem; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); color:#fff; border-radius:4px; font-family:var(--font-sans);"
+                                type="email" />
+                        </div>
+                        <div style="margin-bottom: 2rem;">
+                            <label
+                                style="display:block; margin-bottom:.5rem; color:var(--muted); font-size:var(--text-sm);">Mensaje</label>
+                            <textarea required=""
+                                style="width:100%; padding:1rem; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); color:#fff; border-radius:4px; font-family:var(--font-sans); min-height:120px; resize:vertical; outline:none;"></textarea>
+                        </div>
+                        <div style="margin-bottom: 2rem;">
+                            <label
+                                style="display:block; margin-bottom:.5rem; color:var(--muted); font-size:var(--text-sm);">¿Cómo
+                                supiste de nosotros?</label>
+                            <select required=""
+                                style="width:100%; padding:1rem; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); color:var(--muted); border-radius:4px; appearance:none; font-family:var(--font-sans); cursor:none;">
+                                <option disabled="" selected="" value="">Selecciona una opción</option>
+                                <option style="background:#111; color:#fff;" value="instagram">Instagram</option>
+                                <option style="background:#111; color:#fff;" value="facebook">Facebook</option>
+                                <option style="background:#111; color:#fff;" value="behance">Behance</option>
+                                <option style="background:#111; color:#fff;" value="recomendacion">Recomendación
+                                </option>
+                                <option style="background:#111; color:#fff;" value="otro">Otro</option>
+                            </select>
+                        </div>
+                        -->
+                        <div class="cta-buttons-container" style="justify-content: center;">
+                            <!-- Botón "Conectar" oculto tempralmente
+                            <button class="solid-cta-btn" type="submit">
+                                <span>Conectar</span>
+                            </button>
+                            -->
+                            <a class="solid-wa-btn" href="https://wa.me/528115963868" target="_blank">
+                                <svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24">
+                                    <path
+                                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.878-.788-1.47-1.761-1.643-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z">
+                                    </path>
+                                </svg>
+                                Escríbenos por WhatsApp
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <footer class="footer">
+            <div class="celestial-body"></div>
+            <!-- Movimos shape-3 (resplandor) aquí para evitar saltos y espacios vacíos. -->
+            <div class="bg-shape shape-3 footer-glow"></div>
+            <div class="footer-content relative-z">
+                <div class="footer-logo"><img alt="HYBRIDO" src="assets/Hybrido-Logotipo-Blanco.svg"
+                        style="height: 16px; object-fit: contain;" /></div>
+                <div class="footer-links footer-links-custom">
+                    <div class="footer-social-links">
+                        <a href="https://www.behance.net/hybridodigital" target="_blank"
+                            rel="noopener noreferrer">Behance</a>
+                        <a href="https://instagram.com/hybrido.com.mx" target="_blank"
+                            rel="noopener noreferrer">Instagram</a>
+                        <a href="https://facebook.com/hybrido.com.mx" target="_blank"
+                            rel="noopener noreferrer">Facebook</a>
+                    </div>
+                    <div class="footer-legal-links">
+                        <a href="faq.html">FAQ</a>
+                        <a href="aviso-de-privacidad.html">Aviso de Privacidad</a>
+                        <a href="politica-de-cookies.html">Política de Cookies</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom relative-z footer-bottom-custom">
+                <div class="footer-contact-info">
+                    <p>Monterrey, MX</p>
+                </div>
+                <div class="footer-tagline">
+                    <p>HYBRIDO © 2026</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+    <button class="back-to-top" id="backToTop">
+        <svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24">
+            <path d="M12 19V5M5 12l7-7 7 7"></path>
+        </svg>
+    </button>
+    <script src="js/main.js"></script>
+    <script src="js/hero-bg.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mapNodes = document.querySelectorAll('.map-node');
+            mapNodes.forEach((node, index) => {
+                node.style.animationDelay = `${index * 0.3}s`;
+            });
+        });
+    </script>
+
+    <div id="cookie-banner"
+        style="display: none; position: fixed; bottom: 0; left: 0; width: 100%; background: #0a0a0a; color: #fff; padding: 1rem 2rem; z-index: 9999; box-shadow: 0 -2px 10px rgba(0,0,0,0.5); justify-content: space-between; align-items: center; border-top: 1px solid rgba(255,255,255,0.1);">
+        <p style="margin: 0; font-size: 0.9rem; max-width: 800px; line-height: 1.4;">Utilizamos cookies para mejorar la
+            experiencia web. Puedes revisar nuestra <a href="politica-de-cookies.html"
+                style="color: #fff; text-decoration: underline;">Política de Cookies</a> y <a
+                href="aviso-de-privacidad.html" style="color: #fff; text-decoration: underline;">Aviso de
+                Privacidad</a>.</p>
+        <button class="solid-cta-btn" id="accept-cookies"
+            style="padding: 0.5rem 1.5rem; font-size: 0.9rem; min-width: auto; margin-left: 1rem; border-radius: 4px;">Aceptar</button>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (!localStorage.getItem('cookieConsent')) {
+                const banner = document.getElementById('cookie-banner');
+                if (banner) {
+                    banner.style.display = 'flex';
+                    window.innerWidth <= 768 ? (banner.style.flexDirection = 'column', banner.style.gap = '1rem') : banner.style.flexDirection = 'row';
+                }
+            }
+            const btn = document.getElementById('accept-cookies');
+            if (btn) {
+                btn.addEventListener('click', function () {
+                    localStorage.setItem('cookieConsent', 'true');
+                    const banner = document.getElementById('cookie-banner');
+                    if (banner) banner.style.display = 'none';
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Portal de Proyecto | Miguel de la Rosa</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #f9f9f9;
+            --surface-color: #ffffff;
+            --text-main: #111111;
+            --text-muted: #666666;
+            --accent-dark: #1a1a1a;
+            --accent-light: #e5e5e5;
+            --border-color: #eaeaea;
+            --font-sans: 'Inter', sans-serif;
+            --font-display: 'Syne', sans-serif;
+            --space-sm: 1rem;
+            --space-md: 2.5rem;
+            --space-lg: 5rem;
+            --radius: 8px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: var(--font-sans);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* 1) HERO / ENCABEZADO */
+        .header {
+            padding: var(--space-lg) 0 var(--space-md);
+            border-bottom: 2px solid var(--border-color);
+            margin-bottom: var(--space-md);
+        }
+
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .agency-brand {
+            font-family: var(--font-display);
+            font-weight: 700;
+            font-size: 1.2rem;
+            letter-spacing: 0.05em;
+            text-decoration: none;
+            display: inline-block;
+            transition: opacity 0.3s ease;
+        }
+
+        .agency-brand:hover {
+            opacity: 0.6;
+        }
+
+        .badge {
+            background-color: var(--accent-dark);
+            color: #fff;
+            padding: 0.4rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .project-title {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 600;
+            line-height: 1.1;
+            margin-bottom: 1rem;
+            letter-spacing: -0.02em;
+        }
+
+        .client-info {
+            display: flex;
+            justify-content: space-between;
+            gap: 2rem;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .client-info span strong {
+            color: var(--text-main);
+            font-weight: 500;
+        }
+
+        /* 2) LÍNEA DE PROCESO PROFESIONAL */
+        .process-section {
+            margin-bottom: var(--space-lg);
+        }
+
+        .process-title {
+            font-family: var(--font-display);
+            font-size: 1.4rem;
+            margin-bottom: 2.5rem;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+        }
+
+        .process-roadmap {
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+            margin-bottom: 2.5rem;
+            padding: 0 1rem;
+        }
+
+        .process-roadmap::before {
+            content: '';
+            position: absolute;
+            top: 12px;
+            left: 2rem;
+            right: 2rem;
+            height: 2px;
+            background-color: var(--border-color);
+            z-index: 1;
+        }
+
+        .step {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.8rem;
+            flex: 1;
+        }
+
+        .step-dot {
+            width: 26px;
+            height: 26px;
+            background-color: var(--surface-color);
+            border: 2px solid var(--accent-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+        .step.active .step-dot {
+            border-color: var(--accent-dark);
+            background-color: var(--accent-dark);
+        }
+
+        .step.active .step-dot::after {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background-color: #fff;
+            border-radius: 50%;
+        }
+
+        .step-label {
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            text-align: center;
+            line-height: 1.3;
+        }
+
+        .step.active .step-label {
+            color: var(--text-main);
+            font-weight: 600;
+        }
+
+        .process-desc {
+            background-color: var(--surface-color);
+            padding: 1.5rem 2rem;
+            border-radius: var(--radius);
+            border: 1px solid var(--border-color);
+            color: var(--text-main);
+            font-size: 0.95rem;
+            line-height: 1.8;
+            border-left: 4px solid var(--text-main);
+        }
+
+        .process-desc strong {
+            font-weight: 600;
+        }
+
+        /* 3) SECCIÓN COTIZACIÓN */
+        .section-title {
+            font-family: var(--font-display);
+            font-size: 1.8rem;
+            margin-bottom: 2rem;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+        }
+
+        .card {
+            background-color: var(--surface-color);
+            border-radius: var(--radius);
+            border: 1px solid var(--border-color);
+            padding: 3rem;
+            margin-bottom: var(--space-lg);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.02);
+        }
+
+        .card-list {
+            list-style: none;
+            margin-bottom: 3rem;
+        }
+
+        .card-list li {
+            padding: 1.2rem 0;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            font-size: 1.05rem;
+            color: var(--text-main);
+        }
+
+        .card-list li:last-child {
+            border-bottom: none;
+        }
+
+        .card-list li::before {
+            content: '✓';
+            color: var(--text-muted);
+            font-weight: bold;
+            font-size: 1rem;
+            margin-top: 1px;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .btn-solid {
+            background-color: var(--accent-dark);
+            color: #ffffff;
+            border: 1px solid var(--accent-dark);
+        }
+
+        .btn-solid:hover {
+            background-color: #333333;
+            border-color: #333333;
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--accent-dark);
+            border: 1px solid var(--border-color);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--accent-dark);
+            background-color: var(--bg-color);
+        }
+
+        /* 4) SECCIÓN PRÓXIMOS PASOS */
+        .next-steps-section {
+            margin-bottom: var(--space-lg);
+        }
+
+        .next-steps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .step-card {
+            background-color: var(--surface-color);
+            padding: 2.5rem 2rem;
+            border-radius: var(--radius);
+            border: 1px solid var(--border-color);
+        }
+
+        .step-card span {
+            display: inline-block;
+            color: var(--text-muted);
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 1rem;
+            font-family: var(--font-sans);
+            font-weight: 500;
+            border-bottom: 1px solid var(--accent-light);
+            padding-bottom: 0.5rem;
+            width: 100%;
+        }
+
+        .step-card h4 {
+            font-family: var(--font-display);
+            font-size: 1.25rem;
+            margin-bottom: 0.8rem;
+            color: var(--text-main);
+        }
+
+        .step-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* 5) BARRA DE PROGRESO VISUAL */
+        .progress-section {
+            margin-bottom: var(--space-lg);
+            padding-bottom: var(--space-lg);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .progress-bar-container {
+            width: 100%;
+            height: 12px;
+            background-color: var(--border-color);
+            border-radius: 20px;
+            overflow: hidden;
+            margin-bottom: 1.2rem;
+        }
+
+        .progress-bar-fill {
+            height: 100%;
+            background-color: var(--accent-dark);
+            width: 10%;
+            /* 10% progress */
+            border-radius: 20px;
+        }
+
+        .progress-text {
+            display: flex;
+            justify-content: space-between;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        /* 6) CTA FINAL */
+        .cta-section {
+            padding: 0 0 4rem;
+            margin-bottom: 4rem;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .cta-title {
+            font-family: var(--font-display);
+            font-size: 1.4rem;
+            font-weight: 500;
+            color: var(--text-main);
+            margin-bottom: 2rem;
+            letter-spacing: -0.01em;
+        }
+
+        .cta-btn {
+            font-size: 0.95rem;
+            padding: 0.8rem 2.5rem;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding-bottom: var(--space-lg);
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            font-weight: 500;
+            letter-spacing: 0.02em;
+        }
+
+        @media (max-width: 768px) {
+            .header-top {
+                flex-direction: column;
+                gap: 1.5rem;
+                align-items: center;
+            }
+
+            .client-info {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+
+            .process-roadmap {
+                flex-direction: column;
+                gap: 2rem;
+                align-items: flex-start;
+                padding: 0;
+            }
+
+            .process-roadmap::before {
+                width: 2px;
+                height: 100%;
+                left: 12px;
+                top: 0;
+            }
+
+            .step {
+                flex-direction: row;
+                gap: 1.5rem;
+            }
+
+            .step-label {
+                text-align: left;
+            }
+
+            .card {
+                padding: 2rem 1.5rem;
+            }
+
+            .btn-group {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+        }
+
+        /* Modificaciones Solicitadas */
+        .logo-img {
+            height: 18px;
+            object-fit: contain;
+            filter: invert(1);
+        }
+
+        .step-icon {
+            width: 32px;
+            height: 32px;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+        }
+
+        /* 1) Confirmación - Square */
+        .icon-geo-1 {
+            width: 20px;
+            height: 20px;
+            border: 2px solid var(--text-main);
+        }
+
+        /* 2) Reunión - Two overlapping circles */
+        .icon-geo-2 {
+            position: relative;
+            width: 24px;
+            height: 24px;
+            border: none;
+        }
+
+        .icon-geo-2::before,
+        .icon-geo-2::after {
+            content: '';
+            position: absolute;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            border: 2px solid var(--text-main);
+        }
+
+        .icon-geo-2::before {
+            top: 0;
+            left: 0;
+        }
+
+        .icon-geo-2::after {
+            bottom: 0;
+            right: 0;
+        }
+
+        /* 3) Recolección - Stacked rects */
+        .icon-geo-3 {
+            position: relative;
+            width: 24px;
+            height: 24px;
+            border: none;
+        }
+
+        .icon-geo-3::before,
+        .icon-geo-3::after {
+            content: '';
+            position: absolute;
+            width: 16px;
+            height: 16px;
+            border: 2px solid var(--text-main);
+            background-color: var(--surface-color);
+        }
+
+        .icon-geo-3::before {
+            top: 0;
+            left: 0;
+            z-index: 2;
+        }
+
+        .icon-geo-3::after {
+            bottom: 0;
+            right: 0;
+            z-index: 1;
+        }
+
+        /* 4) Desarrollo - Diamond */
+        .icon-geo-4 {
+            width: 16px;
+            height: 16px;
+            transform: rotate(45deg);
+            border: 2px solid var(--text-main);
+        }
+
+        /* Footer Adjustments */
+        .footer-bottom-custom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer p {
+            margin: 0;
+        }
+
+        @media (max-width: 768px) {
+            .footer-bottom-custom {
+                flex-direction: column;
+                gap: 1rem;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- 1) HERO / ENCABEZADO -->
+        <header class="header">
+            <div class="header-top">
+                <a href="../../index.html" class="agency-brand">
+                    <img src="../../assets/Hybrido-Logotipo-Blanco.svg" alt="HYBRIDO" class="logo-img">
+                </a>
+                <div class="badge">Cotización Enviada</div>
+            </div>
+            <h1 class="project-title">Desarrollo Integral de Presskit</h1>
+            <div class="client-info">
+                <span>Cliente: <strong>Miguel de la Rosa</strong></span>
+                <span>Última actualización: <strong>3 de Marzo de 2026</strong></span>
+            </div>
+        </header>
+
+        <main>
+            <!-- 2) LÍNEA DE PROCESO PROFESIONAL -->
+            <section class="process-section">
+                <h2 class="process-title">Estado del Proyecto</h2>
+                <div class="process-roadmap">
+                    <div class="step active">
+                        <div class="step-dot"></div>
+                        <div class="step-label">Cotización</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-dot"></div>
+                        <div class="step-label">Anticipo</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-dot"></div>
+                        <div class="step-label">Desarrollo Creativo</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-dot"></div>
+                        <div class="step-label">Revisión y Ajustes</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-dot"></div>
+                        <div class="step-label">Entrega Final</div>
+                    </div>
+                </div>
+                <div class="process-desc">
+                    <p>Actualmente nos encontramos en la etapa de <strong>cotización</strong>. Una vez aprobado el
+                        presupuesto y confirmado el anticipo, iniciaremos de inmediato la fase de desarrollo creativo.
+                    </p>
+                </div>
+            </section>
+
+            <!-- 3) SECCIÓN COTIZACIÓN -->
+            <section class="card">
+                <h2 class="section-title">Cotización – Desarrollo Integral de Presskit</h2>
+                <ul class="card-list">
+                    <li>Concepto y dirección visual a la medida</li>
+                    <li>Redacción y estructura de contenidos profesionales</li>
+                    <li>Diseño de piezas visuales interactivas</li>
+                    <li>Optimización multiplataforma y entrega digital</li>
+                    <li>2 rondas completas de revisión y ajustes</li>
+                </ul>
+                <div class="btn-group">
+                    <a href="cotizacion.html" class="btn btn-solid">Ver Cotización</a>
+                    <a href="cotizacion.html#print" target="_blank" class="btn btn-outline">Imprimir / Guardar PDF</a>
+                </div>
+            </section>
+
+            <!-- 4) SECCIÓN PRÓXIMOS PASOS -->
+            <section class="next-steps-section">
+                <h2 class="section-title">¿Qué sucede después de aprobar?</h2>
+                <div class="next-steps-grid">
+                    <div class="step-card">
+                        <div class="step-icon">
+                            <div class="icon-geo-1"></div>
+                        </div>
+                        <span>Paso 01</span>
+                        <h4>Confirmación de anticipo</h4>
+                        <p>Formalización del inicio de proyecto mediante el primer pago acordado según la cotización.
+                        </p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-icon">
+                            <div class="icon-geo-2"></div>
+                        </div>
+                        <span>Paso 02</span>
+                        <h4>Reunión directiva</h4>
+                        <p>Breve reunión o llamada de alineación con dirección creativa para sentar las bases
+                            estratégicas.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-icon">
+                            <div class="icon-geo-3"></div>
+                        </div>
+                        <span>Paso 03</span>
+                        <h4>Recolección de material</h4>
+                        <p>Recopilación de fotografías en alta calidad, archivos musicales y narrativa histórica de la
+                            banda.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-icon">
+                            <div class="icon-geo-4"></div>
+                        </div>
+                        <span>Paso 04</span>
+                        <h4>Desarrollo conceptual</h4>
+                        <p>Inicio de la maquetación, conceptualización visual y redacción persuasiva del Press Kit.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5) BARRA DE PROGRESO VISUAL -->
+            <section class="progress-section">
+                <div class="progress-bar-container">
+                    <div class="progress-bar-fill"></div>
+                </div>
+                <div class="progress-text">
+                    <span>Progreso estimado del proyecto</span>
+                    <span>10%</span>
+                </div>
+            </section>
+
+            <!-- 6) CTA FINAL -->
+            <section class="cta-section fade-up delay-7">
+                <h3 class="cta-title">¿Te interesa conocer más proyectos?</h3>
+                <a href="../../index.html" class="btn btn-outline cta-btn">Conoce Hybrido &rarr;</a>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-bottom-custom">
+                <div class="footer-contact-info">
+                    <p>Portal de Proyecto Exclusivo y Confidencial</p>
+                </div>
+                <div class="footer-tagline">
+                    <p>HYBRIDO © 2026</p>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

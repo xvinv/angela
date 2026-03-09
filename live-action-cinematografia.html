@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>HYBRIDO | Live Action &amp; Cinematografía</title>
+    <meta
+        content="Narrativa visual y dirección fotográfica de alto estándar en entornos reales y controlados. Producción de videoclips musicales y contenido audiovisual."
+        name="description" />
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Syne:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet" />
+    <link href="css/subpage.css" rel="stylesheet" />
+
+    <!-- Open Graph -->
+    <meta content="HYBRIDO | Live Action &amp; Cinematografía" property="og:title" />
+    <meta
+        content="Narrativa visual y dirección fotográfica de alto estándar en entornos reales y controlados. Producción de videoclips musicales y contenido audiovisual."
+        property="og:description" />
+    <meta content="https://hybrido.com.mx/assets/og-image.jpg" property="og:image" />
+    <meta content="https://hybrido.com.mx/live-action-cinematografia.html" property="og:url" />
+    <meta content="website" property="og:type" />
+    <!-- Favicons -->
+    <link href="assets/favicon.ico" rel="icon" sizes="any" />
+    <link href="assets/icon.svg" rel="icon" type="image/svg+xml" />
+    <link href="assets/apple-touch-icon.png" rel="apple-touch-icon" />
+</head>
+
+<body class="dark-theme" style="padding-top: 80px;">
+    <div class="noise-overlay"></div>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    <nav class="navbar">
+        <div class="logo"><a href="index.html" style="line-height: 0; display: inline-block;"><img alt="HYBRIDO"
+                    src="assets/Hybrido-Logotipo-Blanco.svg" style="height: 24px; object-fit: contain;" /></a></div>
+        <div class="menu-btn"><a href="index.html#focus" style="text-decoration:none; color:inherit;">Volver</a></div>
+    </nav>
+    <main class="scroll-container">
+        <section class="panel subpage-hero" id="top">
+            <div class="container">
+                <span class="eyebrow text-center fade-up">DIRECCIÓN CREATIVA Y PRODUCCIÓN AUDIOVISUAL</span>
+                <h1 class="section-title text-center fade-up">Live Action &amp; Cinematografía</h1>
+                <div class="subpage-description fade-up delay-1">
+                    <p>La cinematografía es el arte de contar historias a través de la imagen en movimiento. En HYBRIDO,
+                        abordamos cada proyecto audiovisual con una <strong>visión de dirección fotográfica de alto
+                            estándar</strong>, tanto en entornos reales como en sets controlados, cuidando cada
+                        encuadre,
+                        cada transición de luz y cada segundo de narrativa visual.</p>
+                    <p>Desde videoclips musicales hasta manifiestos corporativos, nuestro equipo domina el arte del
+                        <strong>live action con intención cinematográfica</strong>: composición, movimiento de cámara,
+                        colorimetría y dirección de arte se conjugan para crear piezas que no solo se ven, sino que se
+                        sienten.
+                    </p>
+                </div>
+                <div class="subpage-features fade-up delay-2">
+                    <div class="feature-item">
+                        <span class="sv-number">01</span>
+                        <h3>Dirección Fotográfica</h3>
+                        <p>Composición, iluminación y movimiento de cámara con estándares cinematográficos
+                            profesionales.</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="sv-number">02</span>
+                        <h3>Videoclips Musicales</h3>
+                        <p>Narrativa visual que amplifica la identidad artística y conecta emocionalmente con la
+                            audiencia.</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="sv-number">03</span>
+                        <h3>Postproducción &amp; Color</h3>
+                        <p>Edición, corrección de color y etalonaje para lograr la estética visual precisa de cada
+                            proyecto.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Portafolio Audiovisual -->
+        <section class="panel video-portfolio-section" id="video-portfolio">
+            <div class="container">
+                <span class="eyebrow text-center fade-up">PORTAFOLIO</span>
+                <h2 class="section-title text-center fade-up">Producción Audiovisual</h2>
+                <div class="video-grid fade-up delay-1" id="video-grid">
+                    <!-- Cards are generated dynamically via JavaScript -->
+                </div>
+            </div>
+        </section>
+        <!-- Video Modal -->
+        <div class="video-modal" id="video-modal">
+            <div class="video-modal__inner">
+                <button aria-label="Cerrar" class="video-modal__close" id="video-modal-close">
+                    <svg fill="none" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24">
+                        <line x1="18" x2="6" y1="6" y2="18"></line>
+                        <line x1="6" x2="18" y1="6" y2="18"></line>
+                    </svg>
+                </button>
+                <button aria-label="Video anterior" class="video-modal__nav video-modal__nav--prev"
+                    id="video-modal-prev">
+                    <svg stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                <div class="video-modal__player">
+                    <iframe
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen="" id="video-modal-iframe" src="" title="Reproductor de video"></iframe>
+                </div>
+                <button aria-label="Siguiente video" class="video-modal__nav video-modal__nav--next"
+                    id="video-modal-next">
+                    <svg stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24">
+                        <polyline points="9 6 15 12 9 18"></polyline>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <footer class="footer">
+            <div class="celestial-body"></div>
+            <div class="bg-shape shape-3 footer-glow"></div>
+            <div class="footer-content relative-z">
+                <div class="footer-logo"><img alt="HYBRIDO" src="assets/Hybrido-Logotipo-Blanco.svg"
+                        style="height: 16px; object-fit: contain;" /></div>
+                <div class="footer-links footer-links-custom">
+                    <div class="footer-social-links">
+                        <a href="https://www.behance.net/hybridodigital" target="_blank"
+                            rel="noopener noreferrer">Behance</a>
+                        <a href="https://instagram.com/hybrido.com.mx" target="_blank"
+                            rel="noopener noreferrer">Instagram</a>
+                        <a href="https://facebook.com/hybrido.com.mx" target="_blank"
+                            rel="noopener noreferrer">Facebook</a>
+                    </div>
+                    <div class="footer-legal-links">
+                        <a href="faq.html">FAQ</a>
+                        <a href="aviso-de-privacidad.html">Aviso de Privacidad</a>
+                        <a href="politica-de-cookies.html">Política de Cookies</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom relative-z footer-bottom-custom">
+                <div class="footer-contact-info">
+                    <p>Monterrey, MX</p>
+                </div>
+                <div class="footer-tagline">
+                    <p>HYBRIDO © 2026</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+    <button class="back-to-top" id="backToTop">
+        <svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24">
+            <path d="M12 19V5M5 12l7-7 7 7"></path>
+        </svg>
+    </button>
+    <script src="js/main.js"></script>
+    <script>
+        /* ============================================
+           VIDEO PORTFOLIO DATA
+           ============================================ */
+        const videos = [
+            { title: 'Jhay Pons - Te lo agradezco (Video Oficial)', id: 'ET_yapRckGQ', date: '2023-08-24' },
+            { title: 'Mango - Relaxin\' (Video Oficial)', id: 'fK8XMhF581M', date: '2023-02-03' },
+            { title: 'Jhay Pons - Mírame (Video Oficial)', id: 'fWT8n-X0wv4', date: '2022-01-01' },
+            { title: 'Caro Esquer - Lonely ft. JOZUE (Video Oficial)', id: 'W43knb3311M', date: '2021-09-24' },
+            { title: 'Gezzyboiii x Dedrick Jeraph - Runnin\' (Video Oficial)', id: 'OxcJk2EhlWQ', date: '2021-07-02' },
+            { title: 'Caro Esquer - Quiero (Video Oficial)', id: '5-KbqBJAJwc', date: '2021-04-23' },
+            { title: 'Mango x Velabeats - Nada (Video Oficial)', id: 'La50NX0ExxY', date: '2021-02-26' },
+            { title: 'Veinz Tamez - Coronitas con Limón (Video Oficial)', id: 'PxQFYi7quRA', date: '2020-11-01' },
+            { title: 'Veinz Tamez - Oye Girl (Video Oficial)', id: 'A7EEJqyC7NY', date: '2020-09-10' },
+            { title: 'Veinz Tamez - 3 AM (Video Oficial)', id: 'LzR1U2xndnw', date: '2020-07-29' },
+            { title: 'Mango - Moonlight (Video Oficial)', id: 'vrIBseIhWnA', date: '2020-03-31' },
+            { title: 'Dedrick Jeraph - Ya No Sé (Video Oficial)', id: 'kkUFHxnH864', date: '2018-12-19' }
+        ];
+
+        /* ============================================
+           DOM REFERENCES
+           ============================================ */
+        const videoGrid = document.getElementById('video-grid');
+        const modal = document.getElementById('video-modal');
+        const modalIframe = document.getElementById('video-modal-iframe');
+        const modalClose = document.getElementById('video-modal-close');
+        const modalPrev = document.getElementById('video-modal-prev');
+        const modalNext = document.getElementById('video-modal-next');
+
+        let currentIndex = -1;
+
+        function getEmbedUrl(videoId) {
+            return `https://www.youtube.com/embed/${videoId}?rel=0&autoplay=1`;
+        }
+
+        function getThumbnailUrl(videoId) {
+            return `https://img.youtube.com/vi/${videoId}/hqdefault.jpg`;
+        }
+
+        function renderGrid() {
+            videoGrid.innerHTML = '';
+            videos.forEach((video, index) => {
+                const card = document.createElement('article');
+                card.className = 'video-card';
+                card.setAttribute('role', 'button');
+                card.setAttribute('tabindex', '0');
+                card.setAttribute('aria-label', video.title);
+
+                const thumbWrap = document.createElement('div');
+                thumbWrap.className = 'video-card__thumbnail';
+
+                const img = document.createElement('img');
+                img.src = getThumbnailUrl(video.id);
+                img.alt = video.title;
+                img.loading = 'lazy';
+
+                const playIcon = document.createElement('div');
+                playIcon.className = 'video-card__play';
+
+                thumbWrap.appendChild(img);
+                thumbWrap.appendChild(playIcon);
+                card.appendChild(thumbWrap);
+
+                const info = document.createElement('div');
+                info.className = 'video-card__info';
+                info.innerHTML = `<h3>${video.title}</h3>`;
+                card.appendChild(info);
+
+                card.addEventListener('click', () => openModal(index));
+                card.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openModal(index); }
+                });
+
+                videoGrid.appendChild(card);
+            });
+        }
+
+        function openModal(index) {
+            currentIndex = index;
+            loadModalVideo();
+            modal.classList.add('is-active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            modal.classList.remove('is-active');
+            document.body.style.overflow = '';
+            modalIframe.src = '';
+            currentIndex = -1;
+        }
+
+        function loadModalVideo() {
+            if (currentIndex >= 0 && currentIndex < videos.length) {
+                modalIframe.src = getEmbedUrl(videos[currentIndex].id);
+            }
+        }
+
+        function prevVideo() {
+            currentIndex = (currentIndex > 0) ? currentIndex - 1 : videos.length - 1;
+            loadModalVideo();
+        }
+
+        function nextVideo() {
+            currentIndex = (currentIndex < videos.length - 1) ? currentIndex + 1 : 0;
+            loadModalVideo();
+        }
+
+        modalClose.addEventListener('click', closeModal);
+        modalPrev.addEventListener('click', prevVideo);
+        modalNext.addEventListener('click', nextVideo);
+        modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+        document.addEventListener('keydown', (e) => {
+            if (!modal.classList.contains('is-active')) return;
+            switch (e.key) {
+                case 'Escape': closeModal(); break;
+                case 'ArrowLeft': prevVideo(); break;
+                case 'ArrowRight': nextVideo(); break;
+            }
+        });
+
+        renderGrid();
+    </script>
+
+    <div id="cookie-banner"
+        style="display: none; position: fixed; bottom: 0; left: 0; width: 100%; background: #0a0a0a; color: #fff; padding: 1rem 2rem; z-index: 9999; box-shadow: 0 -2px 10px rgba(0,0,0,0.5); justify-content: space-between; align-items: center; border-top: 1px solid rgba(255,255,255,0.1);">
+        <p style="margin: 0; font-size: 0.9rem; max-width: 800px; line-height: 1.4;">Utilizamos cookies para mejorar la
+            experiencia web. Puedes revisar nuestra <a href="politica-de-cookies.html"
+                style="color: #fff; text-decoration: underline;">Política de Cookies</a> y <a
+                href="aviso-de-privacidad.html" style="color: #fff; text-decoration: underline;">Aviso de
+                Privacidad</a>.</p>
+        <button class="solid-cta-btn" id="accept-cookies"
+            style="padding: 0.5rem 1.5rem; font-size: 0.9rem; min-width: auto; margin-left: 1rem; border-radius: 4px;">Aceptar</button>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (!localStorage.getItem('cookieConsent')) {
+                const banner = document.getElementById('cookie-banner');
+                if (banner) {
+                    banner.style.display = 'flex';
+                    window.innerWidth <= 768 ? (banner.style.flexDirection = 'column', banner.style.gap = '1rem') : banner.style.flexDirection = 'row';
+                }
+            }
+            const btn = document.getElementById('accept-cookies');
+            if (btn) {
+                btn.addEventListener('click', function () {
+                    localStorage.setItem('cookieConsent', 'true');
+                    const banner = document.getElementById('cookie-banner');
+                    if (banner) banner.style.display = 'none';
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>
